@@ -4,245 +4,113 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emilio Paolini</title>
-  <meta name="description" content="Emilio Paolini — Assistant Professor at Sant'Anna School of Advanced Studies, Pisa. Machine learning, networking and distributed systems.">
-  <link rel="canonical" href="https://emiliopaolini.github.io/">
-
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Emilio Paolini">
-  <meta property="og:description" content="Assistant Professor at Sant'Anna School of Advanced Studies, Pisa.">
-  <meta property="og:image" content="https://emiliopaolini.github.io/images/profile.jpg">
-
+  <meta name="description" content="Emilio Paolini, Assistant Professor at Sant'Anna School of Advanced Studies, Pisa. Machine learning, networking and distributed systems.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32x32.png" sizes="32x32">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon-180x180.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<div class="page">
 
-  <!-- ===================== SIDEBAR ===================== -->
-  <aside class="sidebar">
-    <div class="sidebar-inner">
-      <img class="avatar" src="images/profile.jpg" alt="Photo of Emilio Paolini" width="160" height="160">
-      <h1 class="name">Emilio Paolini</h1>
-      <p class="role">
-        Assistant Professor<br>
-        <a href="https://www.santannapisa.it">Sant'Anna School of Advanced Studies</a><br>
-        Pisa, Italy
-      </p>
-      <p class="contact"><a href="mailto:emilio.paolini@santannapisa.it">emilio.paolini@santannapisa.it</a></p>
+  <header class="site-header">
+    <p class="site-name"><a href="index.html">Emilio Paolini</a></p>
+    <nav class="site-nav">
+      <a href="index.html" class="current">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="theses.html">Theses &amp; Open Positions</a>
+    </nav>
+  </header>
 
-      <nav class="sections" aria-label="Sections">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <!-- <a href="#teaching">Teaching</a> -->
-        <a href="#students">Theses &amp; Positions</a>
-      </nav>
-
-      <nav class="links" aria-label="Profiles">
-        <a href="https://scholar.google.com/citations?user=XD-oBWkAAAAJ&amp;sortby=pubdate">Google Scholar</a>
-        <a href="https://www.linkedin.com/in/emilio-paolini-779319102/">LinkedIn</a>
-        <!-- <a href="https://orcid.org/...">ORCID</a> -->
-        <!-- <a href="https://github.com/...">GitHub</a> -->
-        <!-- <a href="files/cv.pdf">CV (PDF)</a> -->
-      </nav>
+  <main>
+    <div class="intro">
+      <div class="intro-text">
+        <p class="position">
+          Assistant Professor<br>
+          <a href="https://www.santannapisa.it">Sant'Anna School of Advanced Studies</a><br>
+          Pisa, Italy
+        </p>
+        <p class="contact">
+          Email: <a href="mailto:emilio.paolini@santannapisa.it">emilio.paolini@santannapisa.it</a><br>
+          <a href="https://scholar.google.com/citations?user=XD-oBWkAAAAJ&amp;sortby=pubdate">Google Scholar</a> ·
+          <a href="https://www.linkedin.com/in/emilio-paolini-779319102/">LinkedIn</a>
+          <!-- · <a href="https://orcid.org/...">ORCID</a> -->
+          <!-- · <a href="files/cv.pdf">CV</a> -->
+        </p>
+      </div>
+      <img class="intro-photo" src="images/profile.jpg" alt="Emilio Paolini">
     </div>
-  </aside>
 
-  <main class="content">
+    <p>
+      I study how artificial intelligence is changing <b>network traffic</b>, and what that means for the networks that carry it. Autonomous agents and distributed training generate traffic that today's networks were not designed for. I work on characterizing and classifying this traffic, and on using what we learn to rethink network design, for example to make federated learning efficient over real mobile networks. Most of this work targets <b>5G and 6G networks</b>, from the radio access network (RAN) to the edge.
+    </p>
 
-    <!-- ===================== ABOUT ===================== -->
-    <section id="about">
-      <h2>About</h2>
-      <p>
-        I am an <strong>Assistant Professor</strong> at the
-        <a href="https://www.santannapisa.it">Sant'Anna School of Advanced Studies</a> in Pisa,
-        working at the intersection of <strong>artificial intelligence, networking and distributed systems</strong>.
-      </p>
-      <p>
-        My research looks at how learning systems and network infrastructure can be designed together:
-        running machine learning inside programmable switches, SmartNICs and FPGAs, detecting threats in real time
-        with graph neural networks, and making distributed and federated learning work over real,
-        imperfect networks — from the RAN and the edge to optical transport.
-      </p>
-    </section>
-
-    <!-- ===================== NEWS ===================== -->
-    <!-- Newest first. Move older items inside <details> below. -->
-    <section id="news">
+    <aside class="newsbox">
       <h2>News</h2>
-      <ul class="news">
-        <li><span class="date">2025</span> <span><em>From Packets to Predictions on GPU</em>, our GPU-accelerated graph-based intrusion detection system, appears in <strong>Computer Networks</strong>.</span></li>
-        <li><span class="date">2025</span> <span><em>Flecto</em>, cross-layer adaptive congestion control with reinforcement learning, presented at <strong>IEEE HPSR 2025</strong>.</span></li>
-        <li><span class="date">2025</span> <span><em>Real-Time Graph Neural Network for Malicious Traffic Detection</em> presented at <strong>IEEE ICMLCN 2025</strong>.</span></li>
-        <li><span class="date">2024</span> <span>🏆 <strong>Best Paper Award</strong> at IEEE HPSR 2024 for <em>A Programmable 5G DU-RU SmartNIC based on MPSoC FPGA</em>.</span></li>
-        <li><span class="date">2024</span> <span><em>In-line any-depth deep neural networks using P4 switches</em> published in the <strong>IEEE Open Journal of the Communications Society</strong>.</span></li>
+      <!-- Newest first. The first 4 items are visible; the rest scroll. -->
+      <ul class="news-scroll">
+        <li><span class="date">Dec 2026</span> New <b>Horizon Europe grant</b> (HORIZON-JU-GH-EDCTP3-2026-03-DIGIT-02) on AI for epidemic surveillance in Africa (SCAI-Com, PI for Sant'Anna).</li>
+        <li><span class="date">Nov 2026</span> Invited talk at ACP 2026 in Hangzhou on learning-aware optical transport for distributed AI.</li>
+        <li><span class="date">Jun 2026</span> Invited talk at OECC 2026 in Busan on scaling LLM fine-tuning in the RAN.</li>
+        <li><span class="date">May 2026</span> Paper in IEEE TNSM on programmable in-network aggregation for federated learning in 5G RANs.</li>
+        <li><span class="date">Feb 2025</span> Started as Assistant Professor at Scuola Superiore Sant'Anna.</li>
+        <li><span class="date">2024</span> GTTI Award for the <b>best Italian PhD thesis in Communication Technologies</b>.</li>
+        <li><span class="date">2024</span> <b>Best Paper Award</b> at IEEE HPSR 2024 for our programmable 5G DU-RU SmartNIC.</li>
       </ul>
-      <!--
-      <details class="older">
-        <summary>Show older news</summary>
-        <ul class="news">
-          <li><span class="date">2023</span> <span>...</span></li>
-        </ul>
-      </details>
-      -->
-    </section>
+    </aside>
 
-    <!-- ===================== RESEARCH ===================== -->
-    <section id="research">
-      <h2>Research interests</h2>
-      <ul class="interests">
-        <li><strong>Resource-aware machine learning</strong> under latency, bandwidth and energy constraints in RAN, edge and optical systems.</li>
-        <li><strong>Federated learning systems</strong> with in-network aggregation, network-assisted scheduling and scalable coordination.</li>
-        <li><strong>Network–learning co-design</strong>, treating the communication infrastructure as an active component of distributed intelligence.</li>
-      </ul>
-    </section>
-
-    <!-- ===================== PUBLICATIONS ===================== -->
-    <!--
-      To add a paper, copy this block (tag: J = journal, C = conference):
-
-      <li class="pub">
-        <span class="tag journal">J</span>
-        <div>
-          <div class="pub-title"><a href="files/papers/FILE.pdf">Title</a></div>
-          <div class="pub-authors">Author One, <strong>Emilio Paolini</strong>, Author Three</div>
-          <div class="pub-venue"><em>Venue</em>, 2026</div>
-          <div class="pub-links"><a href="files/papers/FILE.pdf">[pdf]</a></div>
-        </div>
+   <h2>Research interests</h2>
+    <ul class="themes">
+      <li>
+        <a href="publications.html#ai-traffic">
+          <span class="theme-text">
+            <span class="theme-title">Networking for AI agents and distributed training</span>
+            <span class="theme-desc">How the traffic of LLMs, autonomous agents and distributed training should shape networks, from the RAN to the data center.</span>
+          </span>
+          <span class="theme-link">Papers <span class="arrow">→</span></span>
+        </a>
       </li>
-
-      Optional: <span class="award">🏆 Best Paper Award</span> inside pub-venue;
-      [doi] [code] [slides] links inside pub-links.
-    -->
-    <section id="publications">
-      <h2>Publications</h2>
-      <p class="muted">
-        See also my <a href="https://scholar.google.com/citations?user=XD-oBWkAAAAJ&amp;sortby=pubdate">Google Scholar</a> profile.
-        <span class="legend"><span class="tag journal">J</span> journal <span class="tag conference">C</span> conference</span>
-      </p>
-
-      <h3 class="year">2025</h3>
-      <ol class="pubs">
-        <li class="pub">
-          <span class="tag journal">J</span>
-          <div>
-            <div class="pub-title"><a href="files/papers/ComNet-GPU.pdf">From Packets to Predictions on GPU: Accelerated Graph-based Intrusion Detection System</a></div>
-            <div class="pub-authors">Ahmed Salah Tawfik Ibrahim, <strong>Emilio Paolini</strong>, Filippo Cugini, Francesco Paolucci</div>
-            <div class="pub-venue"><em>Computer Networks</em>, 2025</div>
-            <div class="pub-links"><a href="files/papers/ComNet-GPU.pdf">[pdf]</a></div>
-          </div>
-        </li>
-        <li class="pub">
-          <span class="tag conference">C</span>
-          <div>
-            <div class="pub-title"><a href="files/papers/Real-Time_Graph_Neural_Network_for_Malicious_Traffic_Detection.pdf">Real-Time Graph Neural Network for Malicious Traffic Detection</a></div>
-            <div class="pub-authors">Ahmed Salah Tawfik Ibrahim, <strong>Emilio Paolini</strong>, Filippo Cugini, Francesco Paolucci</div>
-            <div class="pub-venue"><em>IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN)</em>, 2025</div>
-            <div class="pub-links"><a href="files/papers/Real-Time_Graph_Neural_Network_for_Malicious_Traffic_Detection.pdf">[pdf]</a></div>
-          </div>
-        </li>
-        <li class="pub">
-          <span class="tag conference">C</span>
-          <div>
-            <div class="pub-title"><a href="files/papers/Flecto_Cross-Layer_Adaptive_Congestion_Control_with_Reinforcement_Learning.pdf">Flecto: Cross-Layer Adaptive Congestion Control with Reinforcement Learning</a></div>
-            <div class="pub-authors">Cristiano Serra, <strong>Emilio Paolini</strong>, Roger Immich, Alessio Sacco, Guido Marchetto, Flavio Esposito</div>
-            <div class="pub-venue"><em>IEEE International Conference on High Performance Switching and Routing (HPSR)</em>, 2025</div>
-            <div class="pub-links"><a href="files/papers/Flecto_Cross-Layer_Adaptive_Congestion_Control_with_Reinforcement_Learning.pdf">[pdf]</a></div>
-          </div>
-        </li>
-      </ol>
-
-      <h3 class="year">2024</h3>
-      <ol class="pubs">
-        <li class="pub">
-          <span class="tag conference">C</span>
-          <div>
-            <div class="pub-title"><a href="files/papers/Efficient_Distributed_Learning_Over_Lossy_Wireless_Networks.pdf">Efficient Distributed Learning Over Lossy Wireless Networks</a></div>
-            <div class="pub-authors"><strong>Emilio Paolini</strong>, Andrea Pinto, Luca Valcarenghi, Nicola Andriolli, Luca Maggiani, Flavio Esposito</div>
-            <div class="pub-venue"><em>International Conference on Network and Service Management (CNSM)</em>, 2024</div>
-            <div class="pub-links"><a href="files/papers/Efficient_Distributed_Learning_Over_Lossy_Wireless_Networks.pdf">[pdf]</a></div>
-          </div>
-        </li>
-        <li class="pub">
-          <span class="tag conference">C</span>
-          <div>
-            <div class="pub-title"><a href="files/papers/A_Programmable_5G_DU-RU_SmartNIC_based_on_MPSoC_FPGA.pdf">A Programmable 5G DU-RU SmartNIC based on MPSoC FPGA</a></div>
-            <div class="pub-authors">Abdelghani Bourenane, <strong>Emilio Paolini</strong>, Nicola Andriolli, Luca Valcarenghi</div>
-            <div class="pub-venue"><em>IEEE International Conference on High Performance Switching and Routing (HPSR)</em>, 2024 <span class="award">🏆 Best Paper Award</span></div>
-            <div class="pub-links"><a href="files/papers/A_Programmable_5G_DU-RU_SmartNIC_based_on_MPSoC_FPGA.pdf">[pdf]</a></div>
-          </div>
-        </li>
-        <li class="pub">
-          <span class="tag journal">J</span>
-          <div>
-            <div class="pub-title"><a href="files/papers/P4NN-OJCOMS.pdf">In-line Any-depth Deep Neural Networks Using P4 Switches</a></div>
-            <div class="pub-authors"><strong>Emilio Paolini</strong>, Lorenzo De Marinis, Davide Scano, Francesco Paolucci</div>
-            <div class="pub-venue"><em>IEEE Open Journal of the Communications Society</em>, 2024</div>
-            <div class="pub-links"><a href="files/papers/P4NN-OJCOMS.pdf">[pdf]</a></div>
-          </div>
-        </li>
-        <li class="pub">
-          <span class="tag conference">C</span>
-          <div>
-            <div class="pub-title"><a href="files/papers/Pacini-NOMS.pdf">Hierarchical Software-Defined Control for Coordinated RAN and PON-based Transport Scaling</a></div>
-            <div class="pub-authors">Alessandro Pacini, Andrea Sgambelluri, Carlo Centofanti, Andrea Marotta, <strong>Emilio Paolini</strong>, Alessio Giorgetti, Luca Valcarenghi</div>
-            <div class="pub-venue"><em>IEEE Network Operations and Management Symposium (NOMS)</em>, 2024</div>
-            <div class="pub-links"><a href="files/papers/Pacini-NOMS.pdf">[pdf]</a></div>
-          </div>
-        </li>
-        <li class="pub">
-          <span class="tag journal">J</span>
-          <div>
-            <div class="pub-title"><a href="files/papers/Real-Time_OJCOMS.pdf">Real-Time Network Packet Classification Exploiting Computer Vision Architectures</a></div>
-            <div class="pub-authors"><strong>Emilio Paolini</strong>, Luca Valcarenghi, Luca Maggiani, Nicola Andriolli</div>
-            <div class="pub-venue"><em>IEEE Open Journal of the Communications Society</em>, 2024</div>
-            <div class="pub-links"><a href="files/papers/Real-Time_OJCOMS.pdf">[pdf]</a></div>
-          </div>
-        </li>
-        <li class="pub">
-          <span class="tag journal">J</span>
-          <div>
-            <div class="pub-title"><a href="files/papers/Real-Time_access.pdf">Real-Time Clustering Based on Deep Embeddings for Threat Detection in 6G Networks</a></div>
-            <div class="pub-authors"><strong>Emilio Paolini</strong>, Luca Valcarenghi, Luca Maggiani, Nicola Andriolli</div>
-            <div class="pub-venue"><em>IEEE Access</em>, 2024</div>
-            <div class="pub-links"><a href="files/papers/Real-Time_access.pdf">[pdf]</a></div>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- ===================== TEACHING (uncomment when ready) ===================== -->
-    <!--
-    <section id="teaching">
-      <h2>Teaching</h2>
-      <ul class="teaching">
-        <li><span class="date">2026</span> <span><a href="https://...">Course name</a> — Degree programme</span></li>
-      </ul>
-    </section>
-    -->
-
-    <!-- ===================== THESES & POSITIONS ===================== -->
-    <section id="students">
-      <h2>Theses &amp; open positions</h2>
-      <p>
-        I am always happy to work with motivated bachelor's, master's and PhD students who are excited about
-        ML systems and networking research. My work sits at the boundary between networked systems and machine
-        learning, combining algorithm–system co-design with experimental evaluation and measurement-driven analysis.
-      </p>
-      <p>
-        The best way to understand the scope and style of the work is to browse the recent papers above.
-        If you are interested in a thesis or a position, <a href="mailto:emilio.paolini@santannapisa.it">send me an email</a>
-        with your CV and a few lines on what you would like to work on.
-      </p>
-    </section>
-
-    <footer class="footer">© 2026 Emilio Paolini</footer>
+      <li>
+        <a href="publications.html#fl">
+          <span class="theme-text">
+            <span class="theme-title">Federated learning systems over 5G/6G networks</span>
+            <span class="theme-desc">Communication-efficient federated learning, in-network aggregation, federated fine-tuning of LLMs and federated intrusion detection over mobile networks.</span>
+          </span>
+          <span class="theme-link">Papers <span class="arrow">→</span></span>
+        </a>
+      </li>
+      <li>
+        <a href="publications.html#programmable">
+          <span class="theme-text">
+            <span class="theme-title">Hardware-accelerated networking</span>
+            <span class="theme-desc">Running network functions on programmable hardware (e.g., FPGA), from 5G RAN acceleration to line-rate attack detection.</span>
+          </span>
+          <span class="theme-link">Papers <span class="arrow">→</span></span>
+        </a>
+      </li>
+    </ul>
+    <p class="themes-note">
+      These topics reflect my current focus, not fixed boundaries: new problems at the intersection of
+      networking and machine learning are always welcome. If you have an idea, or would like to work together,
+      <a href="theses.html">get in touch</a>.
+    </p>
   </main>
+
+  <footer class="site-footer">Last updated: December 2026</footer>
+</div>
+<script>
+  // Show exactly the first 4 news items; the rest scroll inside the box.
+  (function () {
+    var list = document.querySelector('.news-scroll');
+    if (!list) return;
+    function fit() {
+      var items = list.children;
+      if (items.length <= 4) { list.style.maxHeight = 'none'; return; }
+      list.style.maxHeight = (items[4].offsetTop - list.offsetTop) + 'px';
+    }
+    fit();
+    window.addEventListener('resize', fit);
+  })();
+</script>
 </body>
 </html>
